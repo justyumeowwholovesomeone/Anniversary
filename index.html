@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>For You 💗</title>
+<style>
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: linear-gradient(to bottom, #ffd6e0, #fff);
+  overflow: hidden;
+  text-align: center;
+}
+h1 {
+  margin-top: 100px;
+  font-size: 28px;
+}
+#text {
+  margin-top: 20px;
+  font-size: 20px;
+  opacity: 0;
+  transition: 1s;
+}
+button {
+  margin-top: 30px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #ff8fab;
+  color: white;
+  font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Anniversary 💖</h1>
+<div id="text"></div>
+<button onclick="showText()">กดสิ 💌</button>
+
+<script>
+let messages = [
+"เค้าดีใจนะที่มีเธออยู่ตรงนี้",
+"ถึงจะคุยน้อย แต่รู้สึกเยอะมากเลย",
+"ขอบคุณที่จับมือกันทุกวัน",
+"อยากอยู่แบบนี้ไปนานๆเลยนะ"
+];
+
+let i = 0;
+
+function showText(){
+  if(i < messages.length){
+    let text = document.getElementById("text");
+    text.innerHTML = messages[i];
+    text.style.opacity = 1;
+    i++;
+  }
+}
+</script>
+
+</body>
+</html>
